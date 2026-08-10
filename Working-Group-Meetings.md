@@ -1,13 +1,12 @@
-# Working group meetings
 This page serves as a log of the WG meetings / agenda.
 
-## 2026-08-10: Use cases and Requirements
+# 2026-08-10: Use cases and Requirements
 Agenda:
 1. [First MaterialsDCAT-AP use cases and requirements](https://github.com/MaterialsCommons/MaterialsDCAT-AP/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22use%20case%22)
 2. DCAT [Use cases and requirements](https://www.w3.org/TR/dcat-ucr/)
 3. AOB
 
-## 2026-06-26: Kick-off
+# 2026-06-26: Kick-off
 
 [Slides](https://github.com/user-attachments/files/30898555/2026-06-26.Materials.DCAT-AP.pdf)
 
