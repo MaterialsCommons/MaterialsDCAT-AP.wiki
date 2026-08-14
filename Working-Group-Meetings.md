@@ -1,5 +1,8 @@
 This page serves as a log of the WG meetings / agenda.
 
+# 2026-09: September meeting:
+[Poll](https://beta.framadate.org/polls/0e0e30302f032a68dca6) until 2026-08-31
+
 # 2026-08-10: Use cases and Requirements
 Agenda:
 1. First [MaterialsDCAT-AP use cases](https://github.com/MaterialsCommons/MaterialsDCAT-AP/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22use%20case%22)
