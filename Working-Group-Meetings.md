@@ -1,6 +1,6 @@
 This page serves as a log of the WG meetings / agenda.
 
-# 2026-09: September meeting:
+# 2026-09: September meeting
 [Poll](https://beta.framadate.org/polls/0e0e30302f032a68dca6) until 2026-08-31
 
 # 2026-08-10: Use cases and Requirements
