@@ -5,7 +5,8 @@ Agenda:
 1. Use cases
 2. Regular bi-weekly meeting slot
 3. Copenhagen all-hands meeting agenda
-4. AOB
+4. What should be the relationship of MaterialsDCAT-AP and EMMO and PMDco
+5. AOB
 
 # 2026-08-10: Use cases and Requirements
 Agenda:
