@@ -1,6 +1,11 @@
 This page serves as a log of the WG meetings/agenda.
 Regular WG meetings take place bi-weekly on Fridays at 13:00 Central/Western European time, starting October 9th.
 
+# 2026-10-23
+Agenda:
+1. AHOD meeting debrief
+2. AOB
+
 # 2026-10-09
 Agenda:
 1. Use cases
