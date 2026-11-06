@@ -5,7 +5,8 @@ Regular WG meetings take place bi-weekly on Fridays at 13:00 Central/Western Eur
 Agenda:
 1. Discussion of [Example 1](../blob/main/examples/example1.ttl)
 2. Request for dataset examples to be described
-3. AOB
+3. **Homework assignment**: Each member of the WG - bring at least 1 dataset and try to describe what you think is important to find it in a data catalogue, similarly to [Example 1](../blob/main/examples/example1.ttl)
+4. AOB
 
 # 2026-10-23
 Agenda:
