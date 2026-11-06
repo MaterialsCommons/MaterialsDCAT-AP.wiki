@@ -3,8 +3,9 @@ Regular WG meetings take place bi-weekly on Fridays at 13:00 Central/Western Eur
 
 # 2026-11-06
 Agenda:
-1. Request for dataset examples to be described
-2. AOB
+1. Discussion of [Example 1](../blob/main/examples/example1.ttl)
+2. Request for dataset examples to be described
+3. AOB
 
 # 2026-10-23
 Agenda:
