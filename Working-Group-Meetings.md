@@ -1,5 +1,12 @@
 This page serves as a log of the WG meetings/agenda.
 Regular WG meetings take place bi-weekly on Fridays at 13:00 Central/Western European time, starting October 9th.
+Meeting recordings are available in [the project's Sharepoint](https://fraunhofer.sharepoint.com/:f:/r/sites/MaterialsCommonsProject2026-2030/Freigegebene%20Dokumente/General/03%20Meetings/2%20Working%20meetings%20(WP%20meetings,%20use%20cases,%20etc.)/WP%2002/T2.3%20MaterialsDCAT-AP?d=we5d9f4b43d674fbcb5f00c8f2e45675f&csf=1&web=1&e=364mAZ).
+
+# 2026-11-20
+Agenda:
+1. New issues
+2. New examples/use cases
+3. AOB
 
 # 2026-11-06
 Agenda:
