@@ -5,7 +5,7 @@ Meeting recordings are available in [the project's Sharepoint](https://fraunhofe
 # 2026-11-20
 Agenda:
 1. New issues
-2. New examples/use cases
+2. Homework check: New examples/use cases
 3. AOB
 
 # 2026-11-06
